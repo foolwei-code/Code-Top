@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/root/study/code-Top/build",
+  "command": "/usr/bin/g++ -g -g -std=gnu++17 -o CMakeFiles/08.dir/08.code8.cpp.o -c /root/study/code-Top/08.code8.cpp",
+  "file": "/root/study/code-Top/08.code8.cpp",
+  "output": "CMakeFiles/08.dir/08.code8.cpp.o"
+}
+]

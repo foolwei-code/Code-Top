@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(code-top)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS} -g)
+add_executable(08 08.code8.cpp)

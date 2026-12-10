@@ -6,10 +6,10 @@
     "configurations": [
 
         {
-            "name": "Launch",
+            "name": "algorithm",
             "type": "lldb",
             "request": "launch",
-            "program": "${workspaceFolder}/test",
+            "program": "${workspaceFolder}/build/08",
             "args": [],
             "cwd": "${workspaceFolder}"
         }
