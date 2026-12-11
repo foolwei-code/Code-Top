@@ -1,3 +1,0 @@
-/root/study/code-Top/build/CMakeFiles/08.dir
-/root/study/code-Top/build/CMakeFiles/edit_cache.dir
-/root/study/code-Top/build/CMakeFiles/rebuild_cache.dir
