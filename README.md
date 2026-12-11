@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Code-Top Algorithms
 
 Welcome to my Code-Top repository! 🚀
@@ -30,4 +29,3 @@ The solutions provided here are for learning and reference purposes. The optimal
 
 ---
 *Happy Coding! Keep grinding.* 💪
-EOF
