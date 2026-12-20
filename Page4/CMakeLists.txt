@@ -1,0 +1,1 @@
+add_executable(70.code 70.code70.cpp)
