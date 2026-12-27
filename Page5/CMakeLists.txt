@@ -1,0 +1,1 @@
+add_executable(88 88.code88.cpp)
